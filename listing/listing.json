@@ -1,0 +1,7 @@
+{
+  "categories": ["tools", "services"],
+  "screenshots": [
+    { "file": "screenshots/bases.png", "alt": "Bases locais do Sankhya em cards, com estado, porta do banco, RAM e disco de cada uma, e o total de RAM e disco no topo" },
+    { "file": "screenshots/detalhe.png", "alt": "Detalhe de uma base com a lista de arquivos de log e o server.log do Wildfly ao vivo, com filtro por erros e avisos" }
+  ]
+}
